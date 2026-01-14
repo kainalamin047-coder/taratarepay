@@ -1,0 +1,8 @@
+{
+  "name": "TARATAREPAY",
+  "description": "A high-performance task-earning platform with multi-tier subscriptions, multi-currency wallets, and dual-language support (Bangla & English).",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
